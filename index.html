@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина интернет-магазина</title>
+    <style>
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Корзина интернет-магазина</h1>
+
+    <form id="cartForm" novalidate>
+        <input id="nameInput" type="text" placeholder="Название товара" aria-label="Название товара">
+        <input id="priceInput" type="number" min="0" step="any" placeholder="Цена товара" aria-label="Цена товара">
+        <button id="addButton" type="button">Добавить товар</button>
+        <button id="clearButton" type="button">Очистить корзину</button>
+    </form>
+
+    <ul id="cartList"></ul>
+
+    <p id="countText">Количество товаров: 0</p>
+    <p id="totalText">Общая стоимость: 0.00 сом</p>
+    <p id="messageText" aria-live="polite"></p>
+    <script src="./main.js?v=8"></script>
+</body>
+</html>
